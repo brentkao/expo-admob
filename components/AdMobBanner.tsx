@@ -34,27 +34,6 @@ const styles = StyleSheet.create({
   adContainer: {
     alignItems: "center",
     justifyContent: "center",
-    paddingVertical: 15,
-    width: "100%",
-  },
-  banner: {
-    width: "90%",
-    height: 50,
-    backgroundColor: "#E8E8E8",
-    borderRadius: 8,
-    justifyContent: "center",
-    alignItems: "center",
-    borderWidth: 1,
-    borderColor: "#CCCCCC",
-  },
-  bannerText: {
-    fontSize: 14,
-    fontWeight: "600",
-    color: "#333",
-  },
-  bannerSubtext: {
-    fontSize: 11,
-    color: "#666",
-    marginTop: 2,
+    paddingVertical: 10,
   },
 });

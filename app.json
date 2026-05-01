@@ -16,7 +16,10 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.example.expoadmob",
-      "googleMobileAdsAppId": "ca-app-pub-3940256099942544~1458002754"
+      "googleMobileAdsAppId": "ca-app-pub-3940256099942544~1458002754",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -45,6 +48,12 @@
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "1cbc351c-fda1-4724-a79f-2567ee7dc4d7"
+      }
     }
   }
 }
